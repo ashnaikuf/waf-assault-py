@@ -12,7 +12,7 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 
-url = os.getenv("TARGET_URL_API")
+url = os.getenv("TARGET_URL")
 
 def get_host_from_url(url):
     """Extract host from URL"""
