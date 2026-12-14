@@ -1,0 +1,9 @@
+TARGET_URL=https://owaspjuiceshop.secureedge.xyz/
+TARGET_URL_API=https://randomizerapi.secureedge.xyz/random/1234
+EMAIL1 = "user1@example.com"
+PASSWORD1 = "vpn12345!"
+EMAIL2 = "user2@example.com"
+PASSWORD2 = "vpn12345!"
+EMAIL_ADMIN="admin@juice-sh.op"
+PASSWORD_FILE = "best1050.txt"
+COOKIES="ashmaliciouscookie"
